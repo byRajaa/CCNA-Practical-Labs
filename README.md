@@ -20,9 +20,13 @@ Designed and configured a small enterprise network using Cisco Packet Tracer.
 | Device | VLAN | IP Address    |
 
 |  PC1   |  10  | 192.168.10.10 |
+
 |  PC3   |  10  | 192.168.10.20 |
+
 |  PC2   |  20  | 192.168.20.10 |
+
 |  PC4   |  20  | 192.168.20.20 |
+
 
 ## Verification
 - show vlan brief
