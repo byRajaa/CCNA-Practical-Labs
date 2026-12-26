@@ -35,10 +35,15 @@ STP automatically selects the appropriate port roles and states to prevent Layer
 
 ## Verification Commands
 
+
 show vlan brief
+
 show interfaces trunk
+
 show spanning-tree vlan 10
+
 show spanning-tree vlan 20
+
 
 ## Testing
 
