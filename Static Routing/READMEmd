@@ -1,0 +1,41 @@
+# Static Routing
+
+## Overview
+
+This lab demonstrates Static Routing in a multi-branch enterprise network using Cisco Packet Tracer.
+
+The network consists of three routers representing the Main Office (HQ), Branch 1, and Branch 2. Each router connects to its own LAN, and the routers are interconnected using serial links.
+
+## Network Design
+
+- Three Cisco routers.
+- Three LAN networks.
+- Serial connections between routers.
+- End devices connected to each branch LAN.
+
+## IP Addressing
+
+- HQ LAN: "192.168.10.0/24"
+- Branch 1 LAN: "192.168.20.0/24"
+- Branch 2 LAN: "192.168.30.0/24"
+- WAN links: "10.0.0.0/30", "10.0.0.4/30", "10.0.0.8/30"
+
+## Configuration
+
+- Router interface IP addressing.
+- Static routes using the "ip route" command.
+- Default gateways on end devices.
+- Interface verification.
+
+## Verification
+
+- "show ip interface brief"
+- "show ip route"
+- Ping tests between different branch networks.
+
+## Objective
+
+To understand how manually configured routes enable communication between geographically separated LAN networks.
+
+## Tool:
+Cisco Packet Tracer
